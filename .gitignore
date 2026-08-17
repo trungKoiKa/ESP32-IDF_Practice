@@ -1,0 +1,62 @@
+# =========================
+# ESP-IDF build output
+# =========================
+build/
+
+# Build directories inside projects
+**/build/
+
+# =========================
+# ESP-IDF generated files
+# =========================
+sdkconfig.old
+sdkconfig.bak
+sdkconfig.defaults.old
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Python virtual environment
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# ESP-IDF VS Code generated files
+# =========================
+*.code-workspace
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+
+Espressif/
